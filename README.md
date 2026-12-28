@@ -39,6 +39,10 @@ alt="Elizeu Das Dores Top Languages" />
     <img src="assets/certs/oscp_plus.png" alt="OSCP+" height="100">
   </a>
   &nbsp;&nbsp;
+  <a href="https://credentials.offsec.com/profile/elizeudasdores846266/wallet">
+    <img src="assets/certs/oscp.png" alt="OSCP" height="100">
+  </a>
+  &nbsp;&nbsp;
   <a href="https://aspen.eccouncil.org/VerifyBadge?type=certification&a=066umhKHY08zuQejTsw6HB3G55lIIj8lQ8W8zIenaKw=">
     <img src="https://certwizard.com/sites/default/files/2020-04/CEH-certwizard.png" alt="CEH" height="100">
   </a>
@@ -49,6 +53,10 @@ alt="Elizeu Das Dores Top Languages" />
   &nbsp;&nbsp;
   <a href="https://www.credential.net/520e3ce6-151f-4b34-a31b-baff94642c1c" target="_blank">
     <img src="assets/certs/chmrts.png" alt="CHMRTS - Certified Hybrid Multi-Cloud Red Team Specialist" height="100">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.credential.net/">
+    <img src="assets/certs/crta.png" alt="CRTA - Certified Red Team Analyst" height="100">
   </a>
   &nbsp;&nbsp;
   <a href="https://www.credential.net/fc4667c7-f465-44bd-8476-b46c43ee6873#acc.uVg8WCI0">
