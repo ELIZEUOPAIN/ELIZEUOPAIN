@@ -2,7 +2,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:ff003c&height=160&section=header&text=ELIZEU%20DAS%20DORES&fontSize=40&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Offensive%20Security%20%7C%20Red%20Team%20Operator&descAlignY=65&descSize=17&descColor=ff3860"/>
  
   [![Typing SVG](
-https://readme-typing-svg.herokuapp.com/?color=FF003C&size=26&center=true&vCenter=true&width=800&pause=1500&lines=root%40elizeu%3A~%23+whoami;%F0%9F%8F%86+OSCP%2B+%C2%B7+OSWP+%C2%B7+CEH+%C2%B7+CRTE+%C2%B7+CAPenX+%C2%B7+eWPTX;%F0%9F%8F%86+CRTP+%C2%B7+eCPPT+%C2%B7+CHMRTS+%C2%B7+CRTA;Breaking+things+to+help+fix+them+%3A%29)](https://git.io/typing-svg)
+https://readme-typing-svg.herokuapp.com/?color=FF003C&size=26&center=true&vCenter=true&width=800&pause=1500&lines=root%40elizeu%3A~%23+whoami;%F0%9F%8F%86+OSCP%2B+%C2%B7+OSWP+%C2%B7+CEH+%C2%B7+CRTE+%C2%B7+CPENT;%F0%9F%8F%86+CAPenX+%C2%B7+eWPTX+%C2%B7+CRTP+%C2%B7+eCPPT;%F0%9F%8F%86+CHMRTS+%C2%B7+CRTA;Breaking+things+to+help+fix+them+%3A%29)](https://git.io/typing-svg)
  
 Pentester e pesquisador de segurança ofensiva, focado em testes de intrusão web, rede e Active Directory. Gosto de automatizar o que dá e documentar o que importa.
  
@@ -57,6 +57,10 @@ alt="Elizeu Das Dores Top Languages" />
   &nbsp;&nbsp;
   <a href="https://www.credential.net/50cd789e-c0e6-4878-b70a-9cf5b9043181" target="_blank">
     <img src="assets/certs/crte.png" alt="CRTE - Certified Red Team Expert" height="100">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://aspen.eccouncil.org/VerifyBadge?type=certification&a=/4ANkNi8U1oAC6hPrrXGK3JiZCHwRtuSBldHZYEy6ko=">
+    <img src="assets/certs/cpent.png" alt="CPENT - Certified Penetration Testing Professional" height="100">
   </a>
   &nbsp;&nbsp;
   <a href="https://secops.group/certificate-validation/">
