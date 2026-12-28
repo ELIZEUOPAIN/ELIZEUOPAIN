@@ -39,7 +39,7 @@ alt="Elizeu Das Dores Top Languages" />
     <img src="assets/certs/oscp_plus.png" alt="OSCP+" height="100">
   </a>
   &nbsp;&nbsp;
-  <a href="https://credentials.offsec.com/profile/elizeudasdores846266/wallet">
+  <a href="https://credentials.offsec.com/1fb45831-7bac-41e3-a862-9be0eb28264f#acc.3ZKdC80p">
     <img src="assets/certs/oscp.png" alt="OSCP" height="100">
   </a>
   &nbsp;&nbsp;
@@ -55,7 +55,7 @@ alt="Elizeu Das Dores Top Languages" />
     <img src="assets/certs/chmrts.png" alt="CHMRTS - Certified Hybrid Multi-Cloud Red Team Specialist" height="100">
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.credential.net/">
+  <a href="https://www.credential.net/fa1a0d59-58fa-4c8a-bc42-08557660500f#acc.4waOIgrR">
     <img src="assets/certs/crta.png" alt="CRTA - Certified Red Team Analyst" height="100">
   </a>
   &nbsp;&nbsp;
