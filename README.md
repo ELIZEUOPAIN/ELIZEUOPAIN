@@ -104,6 +104,9 @@ alt="Elizeu Das Dores Top Languages" />
   <a href="https://github.com/ELIZEUOPAIN/Exploit-CVE-2024-9513-NetAdmin-IAM-Allows-User-Enumeration-In-Active-Directory">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=ELIZEUOPAIN&repo=Exploit-CVE-2024-9513-NetAdmin-IAM-Allows-User-Enumeration-In-Active-Directory&theme=radical&hide_border=true&title_color=ff003c&icon_color=ff003c" width="48%" />
   </a>
+  <a href="https://github.com/ELIZEUOPAIN/Smart_Recon_Subdomain_Para_Pentest_E_BugHunter">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=ELIZEUOPAIN&repo=Smart_Recon_Subdomain_Para_Pentest_E_BugHunter&theme=radical&hide_border=true&title_color=ff003c&icon_color=ff003c" width="48%" />
+  </a>
 </p>
  
 <br>
