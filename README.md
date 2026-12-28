@@ -2,7 +2,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:ff003c&height=160&section=header&text=ELIZEU%20DAS%20DORES&fontSize=40&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Offensive%20Security%20%7C%20Red%20Team%20Operator&descAlignY=65&descSize=17&descColor=ff3860"/>
  
   [![Typing SVG](
-https://readme-typing-svg.herokuapp.com/?color=FF003C&size=26&center=true&vCenter=true&width=800&pause=1500&lines=root%40elizeu%3A~%23+whoami;%F0%9F%8F%86+OSCP+%C2%B7+eCPPTv2+%C2%B7+eWPTXv2+%C2%B7+CRTP+%C2%B7+CEH+%C2%B7+CRTE;Breaking+things+to+help+fix+them+%3A%29)](https://git.io/typing-svg)
+https://readme-typing-svg.herokuapp.com/?color=FF003C&size=26&center=true&vCenter=true&width=800&pause=1500&lines=root%40elizeu%3A~%23+whoami;%F0%9F%8F%86+OSCP+%C2%B7+eCPPT+%C2%B7+eWPTX+%C2%B7+CRTP+%C2%B7+CEH+%C2%B7+CRTE;Breaking+things+to+help+fix+them+%3A%29)](https://git.io/typing-svg)
  
 Pentester e pesquisador de segurança ofensiva, focado em testes de intrusão web, rede e Active Directory. Gosto de automatizar o que dá e documentar o que importa.
  
@@ -51,16 +51,16 @@ alt="Elizeu Das Dores Top Languages" />
     <img src="assets/certs/chmrts.png" alt="CHMRTS - Certified Hybrid Multi-Cloud Red Team Specialist" height="100">
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.credential.net/fc4667c7-f465-44bd-8476-b46c43ee6873#acc.YE0v2hLq">
+  <a href="https://www.credential.net/fc4667c7-f465-44bd-8476-b46c43ee6873#acc.uVg8WCI0">
     <img src="assets/certs/crtp.png" alt="CRTP - Certified Red Team Professional" height="100">
   </a>
   &nbsp;&nbsp;
   <a href="https://certs.ine.com/d913661c-e7bc-4772-82d8-643d48d92100#gs.8fief2">
-    <img src="assets/certs/ecpptv2.png" alt="eCPPTv2" height="100">
+    <img src="assets/certs/ecpptv2.png" alt="eCPPT" height="100">
   </a>
   &nbsp;&nbsp;
   <a href="https://certs.ine.com/b90d1e0a-498c-4a03-bdf1-288655dd7706#gs.cli206">
-    <img src="assets/certs/ewptxv2.png" alt="eWPTXv2" height="100">
+    <img src="assets/certs/ewptxv2.png" alt="eWPTX" height="100">
   </a>
   &nbsp;&nbsp;
   <a href="https://secops.group/certificate-validation/">
