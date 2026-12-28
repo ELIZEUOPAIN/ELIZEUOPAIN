@@ -1,23 +1,23 @@
 <div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=header&text=Elizeu%20Das%20Dores&fontSize=38&fontColor=0d1117&animation=fadeIn"/>
- 
+
   [![Typing SVG](
-https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=28&center=true&vCenter=true&width=700&lines=Offensive+Security+%7C+Pentest+%26+Red+Team;eCPPTv2+%C2%B7+eWPTXv2+%C2%B7+OSCP+%C2%B7+CRTP;Breaking+things+to+help+fix+them+%3A%29)](https://git.io/typing-svg)
- 
+https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=28&center=true&vCenter=true&width=800&pause=1500&lines=Offensive+Security+%7C+Pentest+%26+Red+Team;%F0%9F%8F%86+OSCP+%C2%B7+eCPPTv2+%C2%B7+eWPTXv2+%C2%B7+CRTP+%C2%B7+CEH;Breaking+things+to+help+fix+them+%3A%29)](https://git.io/typing-svg)
+
 Pentester e pesquisador de segurança ofensiva, focado em testes de intrusão web, rede e Active Directory. Gosto de automatizar o que dá e documentar o que importa.
- 
+
 <br>
- 
-<img src="https://github-readme-stats.vercel.app/api?username=ELIZEUOPAIN&show_icons=true&theme=radical&hide_border=true&count_private=true" width="49%" alt="Elizeu's GitHub stats" />
+
+<img src="https://github-stats-extended.vercel.app/api?username=ELIZEUOPAIN&show_icons=true&theme=radical&hide_border=true" width="49%" alt="Elizeu's GitHub stats" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ELIZEUOPAIN&theme=radical&hide_border=true" width="49%" alt="Elizeu's GitHub streak" />
- 
-<img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ELIZEUOPAIN&layout=compact&hide_border=true&theme=radical&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117"
+
+<img width="300" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ELIZEUOPAIN&layout=compact&hide_border=true&theme=radical&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117"
 alt="Elizeu Das Dores Top Languages" />
- 
+
 <br>
- 
+
 ### 🛠️ Ferramentas e stack
- 
+
 ![CyberSecurity](https://img.shields.io/badge/-Cybersecurity-0D1117?style=for-the-badge&logo=Cybersecurity&logoColor=white)&nbsp;
 ![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)&nbsp;
 ![Nmap](https://img.shields.io/badge/-Nmap-000000?style=for-the-badge&logo=nmap&logoColor=white)&nbsp;
@@ -31,13 +31,9 @@ alt="Elizeu Das Dores Top Languages" />
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)&nbsp;
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)&nbsp;
 ![Windows](https://img.shields.io/badge/-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
- 
-### 🏆 Troféus
- 
-<img src="https://github-profile-trophy.vercel.app/?username=ELIZEUOPAIN&theme=radical&no-frame=true&row=1&column=7" alt="Elizeu's GitHub trophies" />
- 
+
 ### 📜 Certificações
- 
+
 <p align="left">
   <a href="https://certs.ine.com/d913661c-e7bc-4772-82d8-643d48d92100#gs.8fief2">
     <img src="https://miro.medium.com/v2/resize:fit:618/format:webp/1*Ra-KXCGe3Als-o2Q_IUm4g.png" alt="eCPPTv2" height="100">
@@ -67,23 +63,22 @@ alt="Elizeu Das Dores Top Languages" />
     <img src="https://sidthoviti.com/wp-content/uploads/2024/07/crtp_logo.png" alt="CRTP" height="100">
   </a>
 </p>
- 
- 
- 
+
+
+
 ### 🌐 Redes sociais e contato
- 
+
 <div>
 <a href="https://www.youtube.com/@ELIZEUOPAIN" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
 <a href="mailto:dasdoreselizeu@gmail.com"><img loading="lazy" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/elizeu-das-dores" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </div>
- 
+
 <br>
- 
+
 <p align="center"><b>Contador de visitas</b></p>
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/ELIZEUOPAIN/count.svg" alt="Key:: Visitor's Count" /></p>
- 
+<p align="center"><img align="center" src="https://visitor-badge.laobi.icu/badge?page_id=ELIZEUOPAIN.ELIZEUOPAIN&color=00bfbf" alt="Contador de visitas" /></p>
+
 <br>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=footer"/>
 </div>
- 
