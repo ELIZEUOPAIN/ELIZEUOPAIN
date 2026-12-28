@@ -2,7 +2,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:ff003c&height=160&section=header&text=ELIZEU%20DAS%20DORES&fontSize=40&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Offensive%20Security%20%7C%20Red%20Team%20Operator&descAlignY=65&descSize=17&descColor=ff3860"/>
  
   [![Typing SVG](
-https://readme-typing-svg.herokuapp.com/?color=FF003C&size=26&center=true&vCenter=true&width=800&pause=1500&lines=root%40elizeu%3A~%23+whoami;%F0%9F%8F%86+OSCP%2B+%C2%B7+OSWP+%C2%B7+CEH+%C2%B7+CRTE+%C2%B7+CPENT;%F0%9F%8F%86+CAPenX+%C2%B7+eWPTX+%C2%B7+CRTP+%C2%B7+eCPPT;%F0%9F%8F%86+CHMRTS+%C2%B7+CRTA;Breaking+things+to+help+fix+them+%3A%29)](https://git.io/typing-svg)
+https://readme-typing-svg.herokuapp.com/?color=FF003C&size=26&center=true&vCenter=true&width=800&pause=1500&lines=root%40elizeu%3A~%23+whoami;OSCP%2B+%C2%B7+OSWP+%C2%B7+CEH+%C2%B7+CRTE+%C2%B7+CPENT;CAPenX+%C2%B7+eWPTX+%C2%B7+CRTP+%C2%B7+eCPPT;CHMRTS+%C2%B7+CRTA;Breaking+things+to+help+fix+them+%3A%29)](https://git.io/typing-svg)
  
 Pentester e pesquisador de segurança ofensiva, focado em testes de intrusão web, rede e Active Directory. Gosto de automatizar o que dá e documentar o que importa.
  
@@ -17,7 +17,7 @@ alt="Elizeu Das Dores Top Languages" />
 <br>
 <hr width="60%">
  
-### 🛠️ Ferramentas e stack
+### Ferramentas e stack
  
 ![CyberSecurity](https://img.shields.io/badge/-Cybersecurity-0D1117?style=for-the-badge&logo=Cybersecurity&logoColor=white)&nbsp;
 ![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)&nbsp;
@@ -36,7 +36,7 @@ alt="Elizeu Das Dores Top Languages" />
 <br>
 <hr width="60%">
  
-### 📜 Principais Certificações
+### Principais Certificações
  
 <p align="left">
   <a href="https://credentials.offsec.com/c5f9e858-9000-473b-8c0b-7d659f240151#acc.P0d7WJeD">
@@ -91,7 +91,7 @@ alt="Elizeu Das Dores Top Languages" />
 <br>
 <hr width="60%">
  
-### 🚀 Projetos em destaque
+### Projetos em destaque
  
 <p align="left">
   <a href="https://github.com/ELIZEUOPAIN/Curso-Python-Para-Pentest">
@@ -112,7 +112,7 @@ alt="Elizeu Das Dores Top Languages" />
 <br>
 <hr width="60%">
  
-### 🌐 Redes sociais e contato
+### Redes sociais e contato
  
 <div>
 <a href="https://www.youtube.com/@ELIZEUOPAIN" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
