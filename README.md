@@ -4,7 +4,7 @@
   [![Typing SVG](
 https://readme-typing-svg.herokuapp.com/?color=FF003C&size=26&center=true&vCenter=true&width=800&pause=1500&lines=root%40elizeu%3A~%23+whoami;OSCP%2B+%C2%B7+OSWP+%C2%B7+CEH+%C2%B7+CRTE+%C2%B7+CPENT;CAPenX+%C2%B7+eWPTX+%C2%B7+CRTP+%C2%B7+eCPPT;CHMRTS+%C2%B7+CRTA;Breaking+things+to+help+fix+them+%3A%29)](https://git.io/typing-svg)
  
-Pentester e pesquisador de segurança ofensiva, focado em testes de intrusão web, rede e Active Directory. Gosto de automatizar o que dá e documentar o que importa.
+Red Team pleno, 3 CVEs publicados e OSCP+/CPENT/CRTE. Atuo em todas as frentes de teste de intrusão — do planejamento ao relatório. Gosto de automatizar o que dá e documentar o que importa.
  
 <br>
  
@@ -91,6 +91,17 @@ alt="Elizeu Das Dores Top Languages" />
 <br>
 <hr width="60%">
  
+### Vulnerabilidades publicadas (CVEs)
+
+| CVE | Descrição | PoC |
+| --- | --- | --- |
+| [CVE-2024-24034](https://nvd.nist.gov/vuln/detail/CVE-2024-24034) | Open Redirect no S.I.L. 3.0 (Setor Informática) | [GitHub](https://github.com/ELIZEUOPAIN/PoC-CVE-2024-24034) |
+| [CVE-2024-24035](https://nvd.nist.gov/vuln/detail/CVE-2024-24035) | XSS no S.I.L. 3.1 (Setor Informática) | [GitHub](https://github.com/ELIZEUOPAIN/PoC-CVE-2024-24035) |
+| [CVE-2024-9513](https://nvd.nist.gov/vuln/detail/CVE-2024-9513) | Enumeração de usuário no NetAdmin IAM | [GitHub](https://github.com/ELIZEUOPAIN/Exploit-CVE-2024-9513-NetAdmin-IAM-Allows-User-Enumeration-In-Active-Directory) |
+
+<br>
+<hr width="60%">
+
 ### Projetos em destaque
  
 <p align="left">
