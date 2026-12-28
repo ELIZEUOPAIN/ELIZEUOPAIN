@@ -35,6 +35,14 @@ alt="Elizeu Das Dores Top Languages" />
 ### 📜 Certificações
  
 <p align="left">
+  <a href="https://credentials.offsec.com/c5f9e858-9000-473b-8c0b-7d659f240151#acc.P0d7WJeD">
+    <img src="assets/certs/oscp_plus.png" alt="OSCP+" height="100">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://aspen.eccouncil.org/VerifyBadge?type=certification&a=066umhKHY08zuQejTsw6HB3G55lIIj8lQ8W8zIenaKw=">
+    <img src="https://certwizard.com/sites/default/files/2020-04/CEH-certwizard.png" alt="CEH" height="100">
+  </a>
+  &nbsp;&nbsp;
   <a href="https://www.credential.net/50cd789e-c0e6-4878-b70a-9cf5b9043181" target="_blank">
     <img src="assets/certs/crte.png" alt="CRTE - Certified Red Team Expert" height="100">
   </a>
@@ -43,32 +51,24 @@ alt="Elizeu Das Dores Top Languages" />
     <img src="assets/certs/chmrts.png" alt="CHMRTS - Certified Hybrid Multi-Cloud Red Team Specialist" height="100">
   </a>
   &nbsp;&nbsp;
+  <a href="https://www.credential.net/fc4667c7-f465-44bd-8476-b46c43ee6873#acc.YE0v2hLq">
+    <img src="assets/certs/crtp.png" alt="CRTP - Certified Red Team Professional" height="100">
+  </a>
+  &nbsp;&nbsp;
   <a href="https://certs.ine.com/d913661c-e7bc-4772-82d8-643d48d92100#gs.8fief2">
-    <img src="https://miro.medium.com/v2/resize:fit:618/format:webp/1*Ra-KXCGe3Als-o2Q_IUm4g.png" alt="eCPPTv2" height="100">
+    <img src="assets/certs/ecpptv2.png" alt="eCPPTv2" height="100">
   </a>
   &nbsp;&nbsp;
   <a href="https://certs.ine.com/b90d1e0a-498c-4a03-bdf1-288655dd7706#gs.cli206">
-    <img src="https://miro.medium.com/v2/resize:fit:309/1*Sdc7GZUGE9n4Ix4Zx7I9qA.png?icon=github" alt="eWPTXv2" height="100">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://credentials.offsec.com/c5f9e858-9000-473b-8c0b-7d659f240151#acc.P0d7WJeD">
-    <img src="https://templates.images.credential.net/17303012308215729956811213381538.png" alt="OSCP" height="100">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://credentials.offsec.com/fc9c27a1-12fb-4818-9644-00143035558f#acc.wEP1aRLy">
-    <img src="https://images.credly.com/images/8e66b341-8fa9-43ff-a611-76b72a65b38f/twitter_thumb_201604_image.png" alt="OWSP" height="100">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://aspen.eccouncil.org/VerifyBadge?type=certification&a=066umhKHY08zuQejTsw6HB3G55lIIj8lQ8W8zIenaKw=">
-    <img src="https://certwizard.com/sites/default/files/2020-04/CEH-certwizard.png" alt="CEH" height="100">
+    <img src="assets/certs/ewptxv2.png" alt="eWPTXv2" height="100">
   </a>
   &nbsp;&nbsp;
   <a href="https://secops.group/certificate-validation/">
-    <img src="https://pentestingexams.com/wp-content/uploads/2024/03/cert-stamp-capenx-expert.webp" alt="CAPenX - The SecOps Group" height="100">
+    <img src="assets/certs/capenx.png" alt="CAPenX - The SecOps Group" height="100">
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.credential.net/fc4667c7-f465-44bd-8476-b46c43ee6873#acc.YE0v2hLq">
-    <img src="https://sidthoviti.com/wp-content/uploads/2024/07/crtp_logo.png" alt="CRTP" height="100">
+  <a href="https://credentials.offsec.com/fc9c27a1-12fb-4818-9644-00143035558f#acc.wEP1aRLy">
+    <img src="assets/certs/oswp.png" alt="OSWP" height="100">
   </a>
 </p>
  
