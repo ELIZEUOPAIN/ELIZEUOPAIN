@@ -1,17 +1,17 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=header&text=Elizeu%20Das%20Dores&fontSize=38&fontColor=0d1117&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:ff003c&height=160&section=header&text=ELIZEU%20DAS%20DORES&fontSize=40&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Offensive%20Security%20%7C%20Red%20Team%20Operator&descAlignY=65&descSize=17&descColor=ff3860"/>
 
   [![Typing SVG](
-https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=28&center=true&vCenter=true&width=800&pause=1500&lines=Offensive+Security+%7C+Pentest+%26+Red+Team;%F0%9F%8F%86+OSCP+%C2%B7+eCPPTv2+%C2%B7+eWPTXv2+%C2%B7+CRTP+%C2%B7+CEH;Breaking+things+to+help+fix+them+%3A%29)](https://git.io/typing-svg)
+https://readme-typing-svg.herokuapp.com/?color=FF003C&size=26&center=true&vCenter=true&width=800&pause=1500&lines=root%40elizeu%3A~%23+whoami;%F0%9F%8F%86+OSCP+%C2%B7+eCPPTv2+%C2%B7+eWPTXv2+%C2%B7+CRTP+%C2%B7+CEH+%C2%B7+CRTE;Breaking+things+to+help+fix+them+%3A%29)](https://git.io/typing-svg)
 
 Pentester e pesquisador de segurança ofensiva, focado em testes de intrusão web, rede e Active Directory. Gosto de automatizar o que dá e documentar o que importa.
 
 <br>
 
-<img src="https://github-stats-extended.vercel.app/api?username=ELIZEUOPAIN&show_icons=true&theme=radical&hide_border=true" width="49%" alt="Elizeu's GitHub stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ELIZEUOPAIN&theme=radical&hide_border=true" width="49%" alt="Elizeu's GitHub streak" />
+<img src="https://github-stats-extended.vercel.app/api?username=ELIZEUOPAIN&show_icons=true&theme=radical&hide_border=true&title_color=ff003c&icon_color=ff003c" width="49%" alt="Elizeu's GitHub stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ELIZEUOPAIN&theme=radical&hide_border=true&ring=ff003c&fire=ff003c&currStreakLabel=ff003c" width="49%" alt="Elizeu's GitHub streak" />
 
-<img width="300" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ELIZEUOPAIN&layout=compact&hide_border=true&theme=radical&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117"
+<img width="300" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ELIZEUOPAIN&layout=compact&hide_border=true&theme=radical&title_color=ff003c&icon_color=ff003c&text_color=c9d1d9&bg_color=0d0d0d"
 alt="Elizeu Das Dores Top Languages" />
 
 <br>
@@ -35,6 +35,18 @@ alt="Elizeu Das Dores Top Languages" />
 ### 📜 Certificações
 
 <p align="left">
+  <a href="https://www.credential.net/50cd789e-c0e6-4878-b70a-9cf5b9043181" target="_blank">
+    <img src="assets/certs/crte.png" alt="CRTE - Certified Red Team Expert" height="100">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.credential.net/520e3ce6-151f-4b34-a31b-baff94642c1c" target="_blank">
+    <img src="assets/certs/chmrts.png" alt="CHMRTS - Certified Hybrid Multi-Cloud Red Team Specialist" height="100">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.credential.net/fa1a0d59-58fa-4c8a-bc42-08557660500f" target="_blank">
+    <img src="assets/certs/crta.png" alt="CRTA - Certified Red Team Analyst" height="100">
+  </a>
+  &nbsp;&nbsp;
   <a href="https://certs.ine.com/d913661c-e7bc-4772-82d8-643d48d92100#gs.8fief2">
     <img src="https://miro.medium.com/v2/resize:fit:618/format:webp/1*Ra-KXCGe3Als-o2Q_IUm4g.png" alt="eCPPTv2" height="100">
   </a>
@@ -64,8 +76,6 @@ alt="Elizeu Das Dores Top Languages" />
   </a>
 </p>
 
-
-
 ### 🌐 Redes sociais e contato
 
 <div>
@@ -77,8 +87,8 @@ alt="Elizeu Das Dores Top Languages" />
 <br>
 
 <p align="center"><b>Contador de visitas</b></p>
-<p align="center"><img align="center" src="https://visitor-badge.laobi.icu/badge?page_id=ELIZEUOPAIN.ELIZEUOPAIN&color=00bfbf" alt="Contador de visitas" /></p>
+<p align="center"><img align="center" src="https://visitor-badge.laobi.icu/badge?page_id=ELIZEUOPAIN.ELIZEUOPAIN&color=ff003c" alt="Contador de visitas" /></p>
 
 <br>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff003c,100:000000&height=120&section=footer"/>
 </div>
