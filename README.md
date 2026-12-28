@@ -4,7 +4,7 @@
   [![Typing SVG](
 https://readme-typing-svg.herokuapp.com/?color=FF003C&size=26&center=true&vCenter=true&width=800&pause=1500&lines=root%40elizeu%3A~%23+whoami;OSCP%2B+%C2%B7+OSWP+%C2%B7+CEH+%C2%B7+CRTE+%C2%B7+CPENT;CAPenX+%C2%B7+eWPTX+%C2%B7+CRTP+%C2%B7+eCPPT;CHMRTS+%C2%B7+CRTA;Breaking+things+to+help+fix+them+%3A%29)](https://git.io/typing-svg)
  
-Red Team pleno, 3 CVEs publicados e OSCP+/CPENT/CRTE. Atuo em todas as frentes de teste de intrusão — do planejamento ao relatório.
+Red Team pleno, 3 CVEs publicados e OSCP+/CPENT/CRTE. Atuo em todas as frentes de teste de intrusão (Pentest) do planejamento ao relatório, além de experiência em operações de red team e adversary emulation.
  
 <br>
  
