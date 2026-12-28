@@ -36,6 +36,18 @@ alt="Elizeu Das Dores Top Languages" />
 <br>
 <hr width="60%">
  
+### Metodologias e frameworks
+ 
+![MITRE ATT&CK](https://img.shields.io/badge/-MITRE%20ATT%26CK-ff003c?style=for-the-badge)&nbsp;
+![NIST](https://img.shields.io/badge/-NIST-ff003c?style=for-the-badge)&nbsp;
+![OWASP Top 10](https://img.shields.io/badge/-OWASP%20Top%2010-ff003c?style=for-the-badge&logo=owasp&logoColor=white)&nbsp;
+![PTES](https://img.shields.io/badge/-PTES-ff003c?style=for-the-badge)&nbsp;
+![PCI DSS](https://img.shields.io/badge/-PCI%20DSS-ff003c?style=for-the-badge)&nbsp;
+![BACEN](https://img.shields.io/badge/-BACEN-ff003c?style=for-the-badge)
+ 
+<br>
+<hr width="60%">
+ 
 ### Principais Certificações
  
 <p align="left">
