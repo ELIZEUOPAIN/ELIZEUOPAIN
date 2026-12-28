@@ -6,7 +6,7 @@ https://readme-typing-svg.herokuapp.com/?color=FF003C&size=26&center=true&vCente
  
 <p align="center">
   <i>Red Team pleno, 3 CVEs publicados e OSCP+/CPENT/CRTE.</i><br>
-  <i>Atuo em todas as frentes de teste de intrusão (Pentest) do planejamento ao relatório,<br>além de experiência em operações de red team e adversary emulation.</i>
+  <i>Atuo em todas as frentes de teste de intrusão (Pentest) do planejamento ao relatório,<br>além de experiência em operações de Red Team e Adversary Emulation.</i>
 </p>
  
 <br>
