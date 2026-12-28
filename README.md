@@ -36,7 +36,7 @@ alt="Elizeu Das Dores Top Languages" />
 <br>
 <hr width="60%">
  
-### 📜 Certificações
+### 📜 Principais Certificações
  
 <p align="left">
   <a href="https://credentials.offsec.com/c5f9e858-9000-473b-8c0b-7d659f240151#acc.P0d7WJeD">
